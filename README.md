@@ -18,7 +18,7 @@ TeamFlow is a management web application which allows users to create teams and 
   Users can overview the work on dashboard with visualized data like charts and KPIs.
 
   ## Admin Panel
-  System admin can access and monitor activities within whole application.
+  System admin can access and monitor activities on the application.
 
 # Technologies Used
   ## FrontEnd
