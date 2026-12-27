@@ -31,7 +31,10 @@ TeamFlow is a management web application which allows users to create teams and 
   PostgreSQL
 
   ## Deployment
-  Frontend on Vercel, Backend on Render
+  Frontend on Vercel, Backend on Render, Database on Neon
 
 # Live Demo
 Explore Live - https://team-flow-nu-rouge.vercel.app/
+
+  ## Demo Admin Account
+  Email: user1@example.com, Password: teamflow1
