@@ -6,10 +6,10 @@ TeamFlow is a management web application which allows users to create teams and 
   Registered users can create teams and projects, add members to the team, assign projects to the teams, create tasks and assign users to the tasks.
   
   ## Role based work environment
-  Users are assigned with roles withing the work environment, the roles decides what actions and privileges users are allowed to perform, like OWNER and MANAGER of the team has every access withing their teams and VIEWER has read-only access.
+  Users are assigned with roles within the work environment, the roles decides what actions and privileges users are allowed to perform, like OWNER and MANAGER of the team has every access withing their teams and VIEWER has read-only access.
 
   ## Comments
-  Users can comment on different spaces such as global where every users an read them or withing spaces like Teams, Projects, Tasks, where only users who are associated with that space can read them.
+  Users can comment on different spaces such as global where every users an read them or within spaces like Teams, Projects, Tasks, where only users who are associated with that space can read them.
 
   ## Notifications
   Activities on the environment are notified on dedicated Notification panel where users can look at recent activities.
