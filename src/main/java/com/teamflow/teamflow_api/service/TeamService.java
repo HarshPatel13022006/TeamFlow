@@ -152,10 +152,8 @@ public class TeamService {
         if (targetRole == TeamRole.OWNER) {
             throw new IllegalArgumentException("The owner cannot be removed. Transfer ownership first.");
         }
-
-        boolean leavingSelf = targetUserId.equals(callerId);
-        if (!leavingSelf && targetRole == TeamRole.ADMIN) {
-            requireAtLeast(callerRole, TeamRole.OWNER, "Only the owner can remove admins");
+        if (targetRole == TeamRole.ADMIN && callerRole != TeamRole.OWNER) {
+            throw new AccessDeniedException("Only the owner can remove admins");
         }
 
         Team team = target.getTeam();

@@ -170,6 +170,7 @@ export function ManageMembersModal({ team, onClose, onChanged }: ManageMembersMo
         {members.map((m) => {
           const busy = busyId === m.userId;
           const isOwner = m.role === "OWNER";
+          const canRemove = m.role !== "ADMIN" || team.myRole === "OWNER";
 
           return (
             <li key={m.userId} className="tm-row">
@@ -201,14 +202,16 @@ export function ManageMembersModal({ team, onClose, onChanged }: ManageMembersMo
                         </option>
                       ))}
                     </select>
-                    <button
-                      type="button"
-                      className="tm-remove"
-                      disabled={busy}
-                      onClick={() => removeMember(m)}
-                    >
-                      Remove
-                    </button>
+                    {canRemove && (
+                      <button
+                        type="button"
+                        className="tm-remove"
+                        disabled={busy}
+                        onClick={() => removeMember(m)}
+                      >
+                        Remove
+                      </button>
+                    )}
                   </>
                 )}
               </div>
