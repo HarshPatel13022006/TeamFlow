@@ -14,17 +14,11 @@ import java.util.List;
 public interface CommentRepository extends JpaRepository<Comment, Integer> {
 
     List<Comment> findByScopeOrderByCreatedAtAsc(CommentScope scope);
-
     List<Comment> findByTaskIdOrderByCreatedAtAsc(Integer taskId);
-
     List<Comment> findByProjectIdOrderByCreatedAtAsc(Integer projectId);
-
     List<Comment> findByTeamIdOrderByCreatedAtAsc(Integer teamId);
-
     List<Comment> findByAuthorId(Integer authorId);
-
     List<Comment> findTop500ByOrderByCreatedAtDesc();
-
     List<Comment> findTop500ByScopeOrderByCreatedAtDesc(CommentScope scope);
 
     // Raw stored values (ciphertext or legacy plaintext), bypassing the converter.
