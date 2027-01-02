@@ -95,17 +95,18 @@ public class AdminService {
     }
 
     public List<AdminDTOs.ProjectRow> projects() {
-        return projectRepository.findAll().stream()
-                .map(p -> new AdminDTOs.ProjectRow(
-                        p.getId(),
-                        p.getName(),
-                        p.getTeam().getId(),
-                        p.getTeam().getName(),
-                        p.getStatus(),
-                        projectMemberRepository.findByIdProjectId(p.getId()).size(),
-                        taskRepository.countByProjectId(p.getId()),
-                        p.getCreatedBy().getUsername()))
-                .toList();
+    return projectRepository.findAll().stream()
+            .map(p -> new AdminDTOs.ProjectRow(
+                    p.getId(),
+                    p.getName(),
+                    p.getTeam().getId(),
+                    p.getTeam().getName(),
+                    p.getStatus(),
+                    projectMemberRepository.findByIdProjectId(p.getId()).size(),
+                    taskRepository.countByProjectId(p.getId()),
+                    taskRepository.countCompletedByProjectId(p.getId()),
+                    p.getCreatedBy().getUsername()))
+            .toList();
     }
 
     @Transactional

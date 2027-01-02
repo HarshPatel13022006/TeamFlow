@@ -20,16 +20,17 @@ public final class AdminDTOs {
             List<String> projectNames) {
     }
 
-    public record ProjectRow(
-            Integer id,
-            String name,
-            Integer teamId,
-            String teamName,
-            String status,
-            long memberCount,
-            long taskCount,
-            String createdByUsername) {
-    }
+        public record ProjectRow(
+                Integer id,
+                String name,
+                Integer teamId,
+                String teamName,
+                String status,
+                long memberCount,
+                long taskCount,
+                long completedTaskCount,
+                String createdByUsername) {
+        }
 
     public record Kpi(long total, long addedLast7Days) {
     }
